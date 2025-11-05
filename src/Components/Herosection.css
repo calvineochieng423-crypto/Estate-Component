@@ -196,3 +196,88 @@
         }
     }
 }
+
+@media (max-width: 1000px) {
+    .hero-section {
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding: 2rem 1.5rem;
+        height: auto;
+        min-height: 100vh;
+
+        .hero-content {
+            position: relative;
+            top: auto;
+            left: auto;
+            margin-top: 5rem;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            gap: clamp(10px, 3vw, 18px);
+            color: #fff;
+            text-align: left;
+
+            h1 {
+                font-size: clamp(2rem, 5vw, 2.6rem);
+                font-weight: 600;
+                line-height: 1.1;
+                letter-spacing: 1px;
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                text-transform: uppercase;
+            }
+
+            p {
+                font-size: clamp(1rem, 2.5vw, 1.1rem);
+                line-height: 1.4;
+                opacity: 0.9;
+                max-width: 85%;
+                text-align: left;
+            }
+
+            .hero-btn {
+                margin-top: 1.5rem;
+                padding: 0.9rem 2rem;
+                font-size: clamp(1rem, 2vw, 1.1rem);
+                align-self: flex-start;
+            }
+
+            .arrow-avatar {
+                margin-top: 2rem;
+                align-items: flex-start;
+                justify-content: flex-start;
+            }
+
+            .arrow {
+                left: 5%;
+                top: 0;
+                transform: none;
+                width: 2px;
+                height: 30px;
+            }
+
+            .avatar-section {
+                margin-top: 3rem;
+                align-items: flex-start;
+                text-align: left;
+
+                h4 {
+                    font-size: clamp(0.9rem, 2vw, 1rem);
+                }
+
+                .avatar {
+                    justify-content: flex-start;
+
+                    .wrapper img {
+                        width: 40px;
+                        height: 40px;
+                        margin-left: -8px;
+                    }
+                }
+            }
+        }
+    }
+}

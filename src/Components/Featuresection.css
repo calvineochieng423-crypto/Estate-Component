@@ -322,3 +322,134 @@
 
 
 }
+
+@media (max-width: 1000px) {
+    .feature-section {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding: 0 1.5rem;
+        text-align: left;
+
+        .marque {
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            gap: clamp(10px, 3vw, 15px);
+
+            img {
+                width: 60px;
+                height: 60px;
+            }
+        }
+
+        .content {
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            gap: clamp(15px, 3vw, 20px);
+            margin-bottom: clamp(1.5rem, 5vw, 2rem);
+            text-align: left;
+
+            .about-us,
+            .fund {
+                flex-basis: 100%;
+                align-items: flex-start;
+                text-align: left;
+
+                h2,
+                p {
+                    text-align: left;
+                    max-width: 85%;
+                }
+
+                p {
+                    font-size: clamp(1rem, 2.5vw, 1.1rem);
+                    line-height: 1.4;
+                    opacity: 0.9;
+                }
+
+                .content-btn {
+                    align-self: flex-start;
+                }
+            }
+
+            .fund {
+                .figures {
+                    flex-direction: row;
+                    justify-content: flex-start;
+                    align-items: center;
+                    gap: clamp(1.5rem, 4vw, 2rem);
+                    margin-top: 1rem;
+                }
+
+                h1 {
+                    font-size: clamp(1.8rem, 5vw, 2.2rem);
+                    line-height: 1.1;
+                    letter-spacing: 1px;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    text-transform: uppercase;
+                }
+            }
+        }
+
+        .indoor {
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            gap: clamp(15px, 3vw, 20px);
+            text-align: left;
+
+            .indoor-intro {
+                flex-basis: 100%;
+                align-items: flex-start;
+                text-align: left;
+
+                h1,
+                h2,
+                p {
+                    text-align: left;
+                    max-width: 85%;
+                }
+
+                h1 {
+                    font-size: clamp(1.8rem, 5vw, 2.2rem);
+                    line-height: 1.1;
+                    letter-spacing: 1px;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    text-transform: uppercase;
+                }
+
+                p {
+                    font-size: clamp(1rem, 2.5vw, 1.1rem);
+                    line-height: 1.4;
+                    opacity: 0.9;
+                }
+
+                .indoor-btn {
+                    align-self: flex-start;
+                }
+            }
+
+            .indoor-image {
+                flex-basis: 100%;
+                max-width: 400px;
+                max-height: 400px;
+                border-radius: 50%;
+                margin-top: 1.5rem;
+                display: flex;
+                justify-content: flex-start;
+
+                .svg {
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                }
+            }
+        }
+    }
+}
